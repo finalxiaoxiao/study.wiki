@@ -586,7 +586,7 @@ image::https://user-images.githubusercontent.com/49864524/209103993-6fc2163e-980
 
 ==== *主流程图*
 
-image::(https://user-images.githubusercontent.com/49864524/209104009-397d0a80-78d3-4a49-a121-09518fd58890.png
+image::https://user-images.githubusercontent.com/49864524/209104009-397d0a80-78d3-4a49-a121-09518fd58890.png
 
 如图是比较常见的TaskSnapShot的创建与移除入口。
 
@@ -598,7 +598,7 @@ image::(https://user-images.githubusercontent.com/49864524/209104009-397d0a80-78
 
 ==== *主时序图*
 
-image::(https://user-images.githubusercontent.com/49864524/209104056-b0b84d32-f433-4300-8756-f85a515f05bb.png
+image::https://user-images.githubusercontent.com/49864524/209104056-b0b84d32-f433-4300-8756-f85a515f05bb.png
 
 * 当过渡动画开始执行时，过渡动画控制类AppTransitionController通知snapshot控制类TaskSnapshotController，过渡动画开始执行。那么TaskSnapshotController会将正在关闭的应用的快照存储到缓存和磁盘。
 
