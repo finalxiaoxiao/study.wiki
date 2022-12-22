@@ -15,7 +15,7 @@ v1.0, 2022.11.24
 近年来各大厂商陆续推出可折叠设备，因此需要广大应用开发者适配折叠模式，得以让App具有更加丰富的功能和交互，
 让用户拥有更好的应用使用体验。
 
-image::./imgs/foldable_multiple_postures.png[foldable_multiple_postures.png]
+image::https://user-images.githubusercontent.com/49864524/209105124-cb2ddd16-aa37-4619-b234-56ee26360715.png[foldable_multiple_postures.png]
 
 谷歌在开发者网站已经给出
 https://developer.android.com/guide/topics/large-screens/learn-about-foldables?hl=zh-cn[折叠屏适配指导,window=_blank]，
@@ -155,7 +155,7 @@ public class SplitLayoutActivity extends AppCompatActivity {
 例如
 https://developer.android.google.cn/stories/apps/google-duo[Google DUO]的适配之后的场景
 
-image::./imgs/duo-before-after-tabletop.png[duo-before-after-tabletop.png]
+image::https://user-images.githubusercontent.com/49864524/209105272-d3ec0b67-440d-4692-9fc7-362c430515e1.png[duo-before-after-tabletop.png]
 
 [source,java]
 ----
