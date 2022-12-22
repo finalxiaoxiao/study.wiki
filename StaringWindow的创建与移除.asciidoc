@@ -80,12 +80,12 @@ https://developer.android.com/topic/performance/vitals/launch-time[应用启动,
 ** *_TaskSnapshotSurface_* +
 由于不使用View直接使用应用的截图缓存绘制窗口，它直接向WMS申请WindowState和布局，在Surface上绘制内容。remove()也是直接使用IWindowSession.remove()。这样一看它的职能和ViewRootImpl类似，是一个没有View的简易ViewRootImpl。
 
-image::./imgs/class_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209103618-e86a32db-0c85-4754-a292-a2efb8759182.png)
 
 
 === *主流程图*
 
-image::./imgs/Flow_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209103794-ec544160-617a-4258-be43-433cbbd5cacc.png)
 
 . StaringWindow的创建时机在Activity的启动时。在前面提到Activity的启动是需要一个空白页面或者截图页面过渡的。所以在系统进程收到Activity的启动请求时，根据不同的场景分配不同的启动窗口类型，绘制启动窗口。
 
@@ -94,7 +94,7 @@ image::./imgs/Flow_main.png[]
 
 === *主时序图*
 
-image::./imgs/Seq_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209103850-59770777-a751-47b5-b20b-a8d9118f6f91.png)
 
 从时序图中，我们可以看出StaringWindow的创建与移除主要通过StartingSurface的create和remove实现的。
 
@@ -582,11 +582,11 @@ SnapShot类型的StaringWindow的绘制流程中使用的TaskSnapshot是如何�
     ** *_TaskSnapshot_* +
     应用的快照，存储着应用快照的数据，如Task的Id、Size、TopActivity的ComponentName和最关键的GraphicBuffer。TaskSnapshot实现了Parcelable，因为其他应用也需要应用快照例如Launcher的多任务。
 
-image::./imgs/class_snapshot_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209103993-6fc2163e-980f-4ec2-aa01-b98e08e7e892.png)
 
 ==== *主流程图*
 
-image::./imgs/Flow_snapshot_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209104009-397d0a80-78d3-4a49-a121-09518fd58890.png)
 
 如图是比较常见的TaskSnapShot的创建与移除入口。
 
@@ -598,7 +598,7 @@ image::./imgs/Flow_snapshot_main.png[]
 
 ==== *主时序图*
 
-image::./imgs/Seq_TaskSnapShot_main.png[]
+![image](https://user-images.githubusercontent.com/49864524/209104056-b0b84d32-f433-4300-8756-f85a515f05bb.png)
 
 * 当过渡动画开始执行时，过渡动画控制类AppTransitionController通知snapshot控制类TaskSnapshotController，过渡动画开始执行。那么TaskSnapshotController会将正在关闭的应用的快照存储到缓存和磁盘。
 
