@@ -80,7 +80,7 @@ https://developer.android.com/topic/performance/vitals/launch-time[应用启动,
 ** *_TaskSnapshotSurface_* +
 由于不使用View直接使用应用的截图缓存绘制窗口，它直接向WMS申请WindowState和布局，在Surface上绘制内容。remove()也是直接使用IWindowSession.remove()。这样一看它的职能和ViewRootImpl类似，是一个没有View的简易ViewRootImpl。
 
-image::(https://user-images.githubusercontent.com/49864524/209103618-e86a32db-0c85-4754-a292-a2efb8759182.png)
+image::https://user-images.githubusercontent.com/49864524/209103618-e86a32db-0c85-4754-a292-a2efb8759182.png[]
 
 
 === *主流程图*
